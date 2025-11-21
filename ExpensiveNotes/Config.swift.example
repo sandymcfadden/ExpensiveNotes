@@ -1,0 +1,15 @@
+//
+//  Config.swift.example
+//  ExpensiveNotes
+//
+//  This is a template file. To use it:
+//  1. Copy this file to Config.swift
+//  2. Replace YOUR_API_KEY_HERE with your actual RevenueCat API key
+//  3. Never commit Config.swift to version control
+
+import Foundation
+
+enum Config {
+    // Get your API key from: https://app.revenuecat.com
+    static let revenueCatAPIKey = "YOUR_API_KEY_HERE"
+}

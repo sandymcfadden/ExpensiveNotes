@@ -6,6 +6,11 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		28F1EA432ED0FFE5003BECEC /* RevenueCat in Frameworks */ = {isa = PBXBuildFile; productRef = 28F1EA422ED0FFE5003BECEC /* RevenueCat */; };
+		28F1EA452ED0FFE5003BECEC /* RevenueCatUI in Frameworks */ = {isa = PBXBuildFile; productRef = 28F1EA442ED0FFE5003BECEC /* RevenueCatUI */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		2869BC5B2ED0D92A00DEEF77 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -52,6 +57,8 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				28F1EA452ED0FFE5003BECEC /* RevenueCatUI in Frameworks */,
+				28F1EA432ED0FFE5003BECEC /* RevenueCat in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -112,6 +119,8 @@
 			);
 			name = ExpensiveNotes;
 			packageProductDependencies = (
+				28F1EA422ED0FFE5003BECEC /* RevenueCat */,
+				28F1EA442ED0FFE5003BECEC /* RevenueCatUI */,
 			);
 			productName = ExpensiveNotes;
 			productReference = 2869BC4B2ED0D92800DEEF77 /* ExpensiveNotes.app */;
@@ -171,7 +180,7 @@
 			attributes = {
 				BuildIndependentTargetsInParallel = 1;
 				LastSwiftUpdateCheck = 2600;
-				LastUpgradeCheck = 2600;
+				LastUpgradeCheck = 2610;
 				TargetAttributes = {
 					2869BC4A2ED0D92800DEEF77 = {
 						CreatedOnToolsVersion = 26.0.1;
@@ -195,6 +204,9 @@
 			);
 			mainGroup = 2869BC422ED0D92800DEEF77;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				28F1EA412ED0FFE5003BECEC /* XCRemoteSwiftPackageReference "purchases-ios-spm" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 2869BC4C2ED0D92800DEEF77 /* Products */;
 			projectDirPath = "";
@@ -327,6 +339,7 @@
 				MTL_FAST_MATH = YES;
 				ONLY_ACTIVE_ARCH = YES;
 				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
 				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
 			};
@@ -383,6 +396,7 @@
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
 				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_COMPILATION_MODE = wholemodule;
 				VALIDATE_PRODUCT = YES;
 			};
@@ -570,6 +584,30 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		28F1EA412ED0FFE5003BECEC /* XCRemoteSwiftPackageReference "purchases-ios-spm" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/RevenueCat/purchases-ios-spm.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 5.48.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		28F1EA422ED0FFE5003BECEC /* RevenueCat */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 28F1EA412ED0FFE5003BECEC /* XCRemoteSwiftPackageReference "purchases-ios-spm" */;
+			productName = RevenueCat;
+		};
+		28F1EA442ED0FFE5003BECEC /* RevenueCatUI */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 28F1EA412ED0FFE5003BECEC /* XCRemoteSwiftPackageReference "purchases-ios-spm" */;
+			productName = RevenueCatUI;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 2869BC432ED0D92800DEEF77 /* Project object */;
 }

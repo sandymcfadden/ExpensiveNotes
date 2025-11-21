@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="goldGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FFD700"/>
+      <stop offset="50%" style="stop-color:#FFA500"/>
+      <stop offset="100%" style="stop-color:#FF8C00"/>
+    </linearGradient>
+    <linearGradient id="paperGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FFFEF0"/>
+      <stop offset="100%" style="stop-color:#F5F5DC"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="4" stdDeviation="8" flood-opacity="0.3"/>
+    </filter>
+  </defs>
+  
+  <!-- Background circle -->
+  <circle cx="256" cy="256" r="240" fill="url(#goldGradient)" filter="url(#shadow)"/>
+  
+  <!-- Inner circle for depth -->
+  <circle cx="256" cy="256" r="210" fill="#2D5016" opacity="0.9"/>
+  
+  <!-- Note paper - tilted -->
+  <g transform="translate(256, 256) rotate(-10) translate(-256, -256)">
+    <!-- Paper shadow -->
+    <rect x="135" y="115" width="200" height="250" rx="8" fill="#000" opacity="0.2" transform="translate(5, 5)"/>
+    <!-- Main paper -->
+    <rect x="135" y="115" width="200" height="250" rx="8" fill="url(#paperGradient)"/>
+    <!-- Folded corner -->
+    <path d="M295 115 L335 115 L335 155 Z" fill="#E8E8D0"/>
+    <path d="M295 115 L335 155 L295 155 Z" fill="#D4D4B8"/>
+    <!-- Lines on paper -->
+    <line x1="160" y1="170" x2="300" y2="170" stroke="#CCC" stroke-width="2"/>
+    <line x1="160" y1="200" x2="280" y2="200" stroke="#CCC" stroke-width="2"/>
+    <line x1="160" y1="230" x2="290" y2="230" stroke="#CCC" stroke-width="2"/>
+    <line x1="160" y1="260" x2="260" y2="260" stroke="#CCC" stroke-width="2"/>
+    <line x1="160" y1="290" x2="275" y2="290" stroke="#CCC" stroke-width="2"/>
+    <line x1="160" y1="320" x2="250" y2="320" stroke="#CCC" stroke-width="2"/>
+  </g>
+  
+  <!-- Dollar sign - prominent, overlapping -->
+  <g transform="translate(280, 260)">
+    <!-- Dollar sign shadow -->
+    <text x="5" y="5" font-family="Georgia, serif" font-size="180" font-weight="bold" fill="#000" opacity="0.3">$</text>
+    <!-- Dollar sign main -->
+    <text x="0" y="0" font-family="Georgia, serif" font-size="180" font-weight="bold" fill="url(#goldGradient)">$</text>
+    <!-- Dollar sign highlight -->
+    <text x="-3" y="-3" font-family="Georgia, serif" font-size="180" font-weight="bold" fill="#FFE55C" opacity="0.4">$</text>
+  </g>
+  
+  <!-- Small coin accents -->
+  <circle cx="150" cy="380" r="25" fill="url(#goldGradient)" opacity="0.8"/>
+  <circle cx="150" cy="380" r="18" fill="none" stroke="#B8860B" stroke-width="2"/>
+  
+  <circle cx="380" cy="150" r="20" fill="url(#goldGradient)" opacity="0.8"/>
+  <circle cx="380" cy="150" r="14" fill="none" stroke="#B8860B" stroke-width="2"/>
+</svg>

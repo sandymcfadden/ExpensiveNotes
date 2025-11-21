@@ -10,9 +10,11 @@ import SwiftData
 
 @main
 struct ExpensiveNotesApp: App {
+    @StateObject private var subscriptionManager = SubscriptionManager.shared
+
     var sharedModelContainer: ModelContainer = {
         let schema = Schema([
-            Item.self,
+            Note.self,
         ])
         let modelConfiguration = ModelConfiguration(schema: schema, isStoredInMemoryOnly: false)
 
@@ -26,6 +28,7 @@ struct ExpensiveNotesApp: App {
     var body: some Scene {
         WindowGroup {
             ContentView()
+                .environmentObject(subscriptionManager)
         }
         .modelContainer(sharedModelContainer)
     }
